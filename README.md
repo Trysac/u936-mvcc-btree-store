@@ -8,7 +8,14 @@ Applications that embed a key-value store need concurrent readers that never blo
 
 ## Installation
 
-Add `mvcc-btree-store` to your `Cargo.toml`. This library is written in pure Rust (edition 2024), relies only on the standard library, and is tested for safety.
+The crate is not on crates.io yet. Depend on the repository:
+
+```toml
+[dependencies]
+trysac-mvcc-btree-store = { git = "https://github.com/Trysac/u936-mvcc-btree-store" }
+```
+
+Import it as `mvcc_btree_store`. It is written in Rust (edition 2024, 1.88 or newer) and uses only the standard library.
 
 ## Usage
 
